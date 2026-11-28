@@ -1,5 +1,5 @@
 ---
-status: draft
+status: reviewed 
 title: Rising Income Inequality in the US
 subtitle: What 78 years of data show, and what they can't tell us
 ---
